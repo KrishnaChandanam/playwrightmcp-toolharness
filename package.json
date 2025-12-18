@@ -1,0 +1,30 @@
+{
+  "name": "playwright-mcp-tool-harness",
+  "version": "1.0.0",
+  "description": "Playwright MCP Server tool-coverage harness for capability demonstration",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node --esm src/harness.ts",
+    "start": "node dist/harness.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "playwright",
+    "mcp",
+    "model-context-protocol",
+    "test-automation",
+    "browser-automation"
+  ],
+  "author": "Chandana M Krishna",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  }
+}
